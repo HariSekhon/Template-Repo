@@ -45,6 +45,7 @@ sed -i "/github-readme-stats/! s/Template-Repo/$repo/gi" \
     azure-pipelines.yml \
     bitbucket-pipelines.yml \
     sonar-project.properties \
+    .sonarlint/connectedMode.json \
     .github/workflows/*.y*ml \
     $(find . -type f -name '.*')
 
